@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.firebase
+.netlify
+.vercel
+.DS_Store
+npm-debug.log*

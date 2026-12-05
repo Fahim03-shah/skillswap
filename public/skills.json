@@ -1,0 +1,98 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners. Learn chords, strumming patterns and your first five songs in a relaxed one-to-one setting.",
+    "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=900&q=80",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational English sessions for non-native speakers. Build fluency and confidence through real-life topics and gentle correction.",
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=900&q=80",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Web Development with React",
+    "providerName": "Tanvir Ahmed",
+    "providerEmail": "tanvir@skillswap.com",
+    "price": 30,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Hands-on coding help for HTML, CSS, JavaScript and React. Bring your project or start from scratch — we debug and build together.",
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=900&q=80",
+    "category": "Coding"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Morning Yoga Training",
+    "providerName": "Nusrat Jahan",
+    "providerEmail": "nusrat@skillswap.com",
+    "price": 15,
+    "rating": 4.7,
+    "slotsAvailable": 8,
+    "description": "Gentle Hatha yoga flows to improve flexibility, posture and breathing. Suitable for every fitness level, mats provided.",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=900&q=80",
+    "category": "Fitness"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Smartphone Photography",
+    "providerName": "Rahim Chowdhury",
+    "providerEmail": "rahim@skillswap.com",
+    "price": 18,
+    "rating": 4.5,
+    "slotsAvailable": 4,
+    "description": "Take stunning photos with the phone you already own. Composition, lighting and free editing apps covered on a local photo walk.",
+    "image": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=900&q=80",
+    "category": "Photography"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Home Cooking Basics",
+    "providerName": "Farzana Akter",
+    "providerEmail": "farzana@skillswap.com",
+    "price": 25,
+    "rating": 4.8,
+    "slotsAvailable": 6,
+    "description": "Learn knife skills, spice blending and five everyday Bangladeshi and continental dishes you can cook on a budget.",
+    "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=900&q=80",
+    "category": "Cooking"
+  },
+  {
+    "skillId": 7,
+    "skillName": "Watercolor Painting",
+    "providerName": "Imran Kabir",
+    "providerEmail": "imran@skillswap.com",
+    "price": 22,
+    "rating": 4.4,
+    "slotsAvailable": 5,
+    "description": "Explore washes, blending and layering in watercolor. Each session ends with a finished landscape you can take home.",
+    "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900&q=80",
+    "category": "Art"
+  },
+  {
+    "skillId": 8,
+    "skillName": "Excel for Beginners",
+    "providerName": "Mehedi Hasan",
+    "providerEmail": "mehedi@skillswap.com",
+    "price": 12,
+    "rating": 4.6,
+    "slotsAvailable": 7,
+    "description": "Formulas, tables, charts and pivot tables explained simply — perfect for students and small business owners.",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80",
+    "category": "Coding"
+  }
+]

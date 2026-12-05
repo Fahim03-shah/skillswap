@@ -2,7 +2,7 @@
 
 SkillSwap is an interactive platform where people can offer, learn and trade skills within their local area. Whether it's guitar lessons, language exchange, coding help or yoga training — users can browse listings, see ratings and book sessions with local skill providers.
 
-**Live URL:** https://your-skillswap.netlify.app <!-- replace after deploying -->
+Live URL: https://skillkswap.web.app
 
 ## Purpose
 

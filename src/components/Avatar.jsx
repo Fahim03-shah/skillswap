@@ -1,8 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 // Shows the user's photo, falling back to their initial if the URL is missing or broken.
 const Avatar = ({ user, className = "h-10 w-10" }) => {
   const [broken, setBroken] = useState(false);
+
+  // Retry loading when the photo URL changes (e.g. after a profile update)
+  useEffect(() => setBroken(false), [user?.photoURL]);
   const initial = (user?.displayName || user?.email || "U").charAt(0).toUpperCase();
 
   if (!user?.photoURL || broken) {
